@@ -4,8 +4,6 @@ I'm a freelance B2B marketing consultant. I work with small tech companies on co
 
 **Where I work:** freelance, currently partnering with a handful of small tech companies. Open to new freelance projects and full-time B2B marketing/content manager roles.
 
-**Where I post:** [LinkedIn](https://linkedin.com/in/kb-marketing-manager)
-
-**What I'm into:** yoga, learning French and Bahasa, and spending time with my little rescue girl Winnie 🐾
+**What I'm into:** yoga, all types of sports, thriller books, languages, and spending time with my little rescue girl Winnie 🐾
 
 <img src="winnie.png" width="220" alt="Winnie" />
